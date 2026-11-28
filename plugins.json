@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:12:50.589Z",
+  "generatedAt": "2026-11-28T11:58:53.623Z",
   "core": {
     "id": "daukle",
     "repo": "daukle/daukle",
@@ -437,10 +437,10 @@
         }
       ],
       "release": {
-        "tag": "2.7.4",
-        "publishedAt": "2026-11-28T10:11:44Z"
+        "tag": "2.8.0",
+        "publishedAt": "2026-11-28T11:57:59Z"
       },
-      "tip": "243875c62f612bc9b9b8b170becb6d06d994d5d9",
+      "tip": "22f52b1c171a34cfd889ae09e4e93e184b36349d",
       "detect": [
         {
           "files": [
@@ -455,8 +455,8 @@
         "build"
       ],
       "asset": {
-        "url": "https://github.com/daukle/cmake/releases/download/2.7.4/plugin.lua",
-        "sha256": "6fe3dc8768b9fffe7c1e732a9a12568efb8d8c7e8209de03ac193b22e3c9df99"
+        "url": "https://github.com/daukle/cmake/releases/download/2.8.0/plugin.lua",
+        "sha256": "7f6fa6c8e291f91323c134332a1851dc14ff1057c4aa3f5508955c0e4e5044ac"
       },
       "declares": [
         "toolchain"
