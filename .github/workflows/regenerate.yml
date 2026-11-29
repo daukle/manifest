@@ -20,26 +20,36 @@ jobs:
   regenerate:
     uses: intisy/workflows/.github/workflows/regenerate.yml@main
     with:
-      branch: development
       command: npm run generate
       paths: plugins.json
-      # Every run rewrites generatedAt, so without this a nightly job would commit, merge and start
-      # CI every night whether the org changed or not.
+      # Every run rewrites generatedAt, so without this a nightly job would commit, test and promote
+      # every night whether the org changed or not.
       skip_if_only: generatedAt
     secrets:
       envPAT: ${{ secrets.PAT }}
 
-  promote:
+  # The suite test.yml runs, on the commit the regeneration wrote, whose own push skips CI.
+  test:
     needs: regenerate
     if: needs.regenerate.outputs.committed == 'true'
-    uses: intisy/workflows/.github/workflows/merge.yml@main
+    permissions:
+      contents: read
+    uses: intisy/workflows/.github/workflows/test.yml@main
     with:
-      source: development
-      target: main
-      # README.md and NOT plugins.json. generated_paths names what is held to the branch being
-      # merged INTO, so main's generated README survives a merge from a development branch that
-      # does not track one. Naming plugins.json here would restore main's old copy and throw the
-      # regeneration away, which is the opposite of this workflow.
-      generated_paths: README.md
+      ref: ${{ needs.regenerate.outputs.commit }}
+      line_endings: true
+      toolchains: node
+      runners: '["ubuntu-latest", "windows-latest", "macos-latest"]'
+      node_install: 'echo "no dependencies: that is the point"'
+      node_build: ''
+      node_test: 'npm test'
     secrets:
       envPAT: ${{ secrets.PAT }}
+
+  promote:
+    needs: [regenerate, test]
+    permissions:
+      contents: write
+    uses: intisy/workflows/.github/workflows/promote.yml@main
+    with:
+      commit: ${{ needs.regenerate.outputs.commit }}
