@@ -44,7 +44,7 @@
       "tag": "0.25.0",
       "publishedAt": "2026-11-11T10:57:21Z"
     },
-    "tip": "54191ca478ffe0a21612e3a2017cf8e695b3f97f",
+    "tip": "240abe79c2cecae66aaaad5b466e580675b40594",
     "detect": [],
     "replaces": {},
     "skip": [],
@@ -87,7 +87,7 @@
         "tag": "1.2.0",
         "publishedAt": "2026-10-15T19:56:14Z"
       },
-      "tip": "dd3c88a05e7200b11883860b88d60087eb717f0c",
+      "tip": "b31c0d063616830a0df4f3a13cd91e4d6afa2cc4",
       "detect": [],
       "replaces": {},
       "skip": [],
@@ -155,7 +155,7 @@
         "tag": "1.5.1",
         "publishedAt": "2026-11-30T12:15:12Z"
       },
-      "tip": "b5c1c9551057571400133a00aeb482861b88e2fd",
+      "tip": "578b81d6191a5f4fb20c4448b79e91f26b3ff53b",
       "detect": [],
       "replaces": {},
       "skip": [],
@@ -210,7 +210,7 @@
         "tag": "4.27.2",
         "publishedAt": "2026-11-10T21:24:56Z"
       },
-      "tip": "33b93f6b2d8d0b805c7db129ab9b47e93e50d058",
+      "tip": "b0916eca9005b28f698e6bbf10f73e3b53881170",
       "detect": [
         {
           "files": [
@@ -264,7 +264,7 @@
         "tag": "1.7.1",
         "publishedAt": "2026-11-10T19:03:47Z"
       },
-      "tip": "5788a981e163dbfedf40c38f1065861905742dd4",
+      "tip": "c6cbd30f7eb5b06a0e20c8f38c51c9864f0bf47d",
       "detect": [],
       "replaces": {},
       "skip": [],
@@ -308,7 +308,7 @@
         "tag": "1.1.0",
         "publishedAt": "2026-10-15T15:38:58Z"
       },
-      "tip": "b70776dcd87cc7f05887dbed769ca97e58a83ac6",
+      "tip": "faf6a39cdead71fe4415c347d4ad15910d589a37",
       "detect": [],
       "replaces": {
         "gradle": {
@@ -355,7 +355,7 @@
         "tag": "1.0.0",
         "publishedAt": "2026-10-01T18:55:03Z"
       },
-      "tip": "e6463312041c55c4c541eae2e85732385802a77c",
+      "tip": "f503ba8cb7721f32c0d2bdf8b93228183b0b0cf5",
       "detect": [],
       "replaces": {},
       "skip": [],
@@ -390,7 +390,7 @@
         "tag": "1.0.0",
         "publishedAt": "2026-10-02T11:00:49Z"
       },
-      "tip": "9c0349a82d52c90acd8c0305f50539439745fa65",
+      "tip": "656c8069bdfa6e134164a28f8604e138b2e4bb9c",
       "detect": [],
       "replaces": {},
       "skip": [],
@@ -441,7 +441,7 @@
         "tag": "2.17.0",
         "publishedAt": "2026-11-30T09:13:36Z"
       },
-      "tip": "d9be16f5dd8989a31d7c79fcf075ccb0aa9dfcf0",
+      "tip": "e0c9fbb95bf3146dfcb2530815003599fdc0ee9a",
       "detect": [
         {
           "files": [
@@ -564,7 +564,7 @@
         "tag": "2.16.4",
         "publishedAt": "2026-11-10T19:58:48Z"
       },
-      "tip": "8dd641b28fa7f034201b90403290089272ecd642",
+      "tip": "d6f7e7bf5cba3160e9b015bf3ed2c25354a62aea",
       "detect": [
         {
           "files": [
@@ -639,7 +639,7 @@
         "tag": "2.4.1",
         "publishedAt": "2026-11-09T17:50:28Z"
       },
-      "tip": "6a1b8241073beaf4db68b7b788fb39c64b36e3f7",
+      "tip": "302081a3cf11fbf0809e381f08195fd19a0139b5",
       "detect": [],
       "replaces": {
         "npm": {
@@ -736,7 +736,7 @@
     "wikiPages": [],
     "examples": [],
     "release": null,
-    "tip": "10167fa43188dd16d5f5033e98fecc127cc3b55a",
+    "tip": "c114db0a346d6aa6450178880537f3d29f1cd5f7",
     "detect": [],
     "replaces": {},
     "skip": [],
