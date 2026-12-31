@@ -271,7 +271,7 @@
       "skip": [],
       "asset": {
         "url": "https://github.com/daukle/pack/releases/download/1.0.0/plugin.lua",
-        "sha256": "6936791f12358e51d877f2c88e7594c3d2d51c022a6ac9c2472db3265cfd73ac"
+        "sha256": "4aca324595d8250b075da543c267c714638e33fb99127e42fadaaaaf4fd9d773"
       },
       "declares": [
         "toolchain"
